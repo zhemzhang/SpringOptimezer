@@ -212,3 +212,13 @@ This repository is built upon the **Controllers** section of [Spring-It-On](http
 This work was inspired by the valuable insights shared by [Jianlin Su](https://spaces.ac.cn/archives/5655) and [Daniel Holden](https://theorangeduck.com/page/spring-roll-call) through their blogs.
 
 ## Citing SpringOptimizer
+
+@software{zhemzhang_springoptimezer_2026,
+  author    = {zheminzhang},
+  title     = {SpringOptimizer: A Spring-Damper Optimizer for Neural Networks},
+  year      = {2026},
+  month     = {dec},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25090782},
+  url       = {https://doi.org/10.5281/zenodo.25090782}
+}
