@@ -53,7 +53,7 @@ Equation (3) shows that the negative gradient $-g$ can be regarded as the veloci
 If we also treat the learning rate $\eta$ as the time step $\Delta t$ and replace $\theta$ with the position $x$, then Equation (1) becomes
 
 $$
-x_t = x_{t-1} + \Delta t\, v_{t-1} 
+x_t = x_{t-1} + \Delta t v_{t-1} 
 \qquad (5)
 $$
 
@@ -89,7 +89,7 @@ x_t &= x_{t-1}+
 \right)
 +\frac{B_t}{d^2}
 +\frac{A_t}{d}
-+\Delta t\, v_{\mathrm{goal}}\\
++\Delta t v_{\mathrm{goal}}\\
 v_t &= \alpha(A_t+B_t\Delta t)+v_{\mathrm{goal}}\\ 
 a_t &= \alpha(a_{t-1}-B_td\Delta t)
 \end{aligned}
@@ -205,36 +205,6 @@ from springOptimizer import SpringOptimizer
 
 optimizer = SpringOptimizer(model.parameters(), lr=4.0, d=2.11, beta=0.05, weight_decay=8e-6)
 ```
-
-## Preliminary Experiments
-
-### Image Classification
-
-**ImageNet-1K**
-
-|  Backbone   |     Method      | acc@1 |
-|:-----------:|:---------------:|:-----:|
-|   Swin-T    |      AdamW      | 81.1  |
-|   Swin-T    | SpringOptimizer | 81.2  |
-|  ResNet-50  |      AdamW      | 77.0  |
-|  ResNet-50  | SpringOptimizer | 77.9  |
-
-**Setup**
-
-BASE_LR = 4.0, MIN_LR = 4e-2, WARMUP_LR = 4e-3
-
-### Object Detection
-
-**COCO Object Detection (2017 val)**
-
-|   Backbone    |     Method      | mAP_0.5 | mAP_0.5:0.95 |
-|:-------------:|:---------------:|:-------:|:------------:|
-|  yolov3-spp   |       SGD       |  65.3   |     45.3     |
-|  yolov3-spp   | SpringOptimizer |  65.2   |     45.3     |
-
-**Setup**
-
-BASE_LR = 0.1, MIN_LR = 1e-4
 
 ## Acknowledgements
 
