@@ -213,12 +213,16 @@ This work was inspired by the valuable insights shared by [Jianlin Su](https://s
 
 ## Citing SpringOptimizer
 
-@software{zhemzhang_springoptimezer_2026,
-  author    = {zheminzhang},
+If you use SpringOptimizer in your work, please cite it as:
+
+```bibtex
+@software{zheminzhang_springoptimizer_2026,
+  author    = {Zhemin Zhang},
   title     = {SpringOptimizer: A Spring-Damper Optimizer for Neural Networks},
   year      = {2026},
-  month     = {dec},
+  month     = dec,
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.25090782},
   url       = {https://doi.org/10.5281/zenodo.25090782}
 }
+```
