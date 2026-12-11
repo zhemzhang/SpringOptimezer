@@ -210,3 +210,5 @@ optimizer = SpringOptimizer(model.parameters(), lr=4.0, d=2.11, beta=0.05, weigh
 
 This repository is built upon the **Controllers** section of [Spring-It-On](https://theorangeduck.com/page/spring-roll-call#controllers). 
 This work was inspired by the valuable insights shared by [Jianlin Su](https://spaces.ac.cn/archives/5655) and [Daniel Holden](https://theorangeduck.com/page/spring-roll-call) through their blogs.
+
+## Citing SpringOptimizer
